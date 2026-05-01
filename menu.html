@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Menu – Seoul Bites</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <!-- Polices Google : Montserrat pour les titres, Inter pour le texte -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       HEADER — Logo + navigation principale
+  ════════════════════════════════════════════════════════════ -->
+  <header>
+    <a href="index.html" class="logo">SEOUL<span>BITES</span></a>
+    <nav>
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="contact.html" class="nav-btn">Réserver</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       HERO MENU — Bannière sobre avec titre
+       Fond noir avec overlay pour cohérence visuelle
+  ════════════════════════════════════════════════════════════ -->
+  <section class="menu-hero">
+    <div class="menu-hero-content">
+      <span class="hero-tag">Seoul Bites</span>
+      <h1>Notre Menu</h1>
+      <p>Des saveurs authentiques de Corée du Sud, préparées chaque jour avec des ingrédients frais.</p>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       MENU COMPLET — Organisé par catégories
+       Filtres JS pour afficher par catégorie
+  ════════════════════════════════════════════════════════════ -->
+  <section class="section menu-complet">
+
+    <!-- ── Filtres de catégorie ── -->
+    <!-- script.js gère le filtrage des plats par catégorie -->
+    <div class="menu-filtres">
+      <button class="filtre-btn active" data-filtre="tous">Tous</button>
+      <button class="filtre-btn" data-filtre="entrees">Entrées</button>
+      <button class="filtre-btn" data-filtre="plats">Plats principaux</button>
+      <button class="filtre-btn" data-filtre="desserts">Desserts</button>
+      <button class="filtre-btn" data-filtre="boissons">Boissons</button>
+    </div>
+
+    <!-- ── Grille des plats ── -->
+    <div class="menu-grid" id="menu-grid">
+
+      <!-- ── ENTRÉES ── -->
+
+      <!-- Entrée 1 -->
+      <div class="menu-card" data-categorie="entrees">
+        <img src="image/kimchi.jpg" alt="Kimchi">
+        <div class="menu-card-body">
+          <h3>Kimchi</h3>
+          <p>Chou fermenté épicé, plat traditionnel coréen incontournable.</p>
+          <div class="menu-card-footer">
+            <span class="menu-price">5,90 €</span>
+            <span class="menu-tag">Végétarien</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Entrée 2 -->
+      <div class="menu-card" data-categorie="entrees">
+        <img src="image/gyoza.jpg" alt="Mandu">
+        <div class="menu-card-body">
+          <h3>Mandu</h3>
+          <p>Raviolis coréens cuits à la vapeur, farcis au porc et aux légumes.</p>
+          <div class="menu-card-footer">
+            <span class="menu-price">8,90 €</span>
+            <span class="menu-tag">Entrée</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Entrée 3 -->
+      <div class="menu-card" data-categorie="entrees">
+        <img src="image/japchae.jpg" alt="Japchae">
+        <div class="menu-card-body">
+          <h3>Japchae</h3>
+          <p>Nouilles de patate douce sautées avec légumes et bœuf mariné à la sauce soja.</p>
+          <div class="menu-card-footer">
+            <span class="menu-price">9,90 €</span>
+            <span class="menu-tag">Entrée</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- ── PLATS PRINCIPAUX ── -->
+
+      <!-- Plat 1 -->
+      <div class="menu-card" data-categorie="plats">
+        <img src="image/bibimbap.jpg" alt="Bibimbap">
+        <div class="menu-card-body">
+          <h3>Bibimbap</h3>
+          <p>Riz chaud garni de légumes sautés, bœuf mariné et œuf, sauce gochujang.</p>
+          <div class="menu-card-footer">
+            <span class="menu-price">14,90 €</span>
+            <span class="menu-tag">Best-seller</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Plat 2 -->
+      <div class="menu-card" data-categorie="plats">
+        <img src="image/korean-bbq.jpg" alt="Korean BBQ">
+        <div class="menu-card-body">
+          <h3>Korean BBQ</h3>
+          <p>Viandes marinées grillées à la table sur charbon de bois, kimchi et banchan.</p>
+          <div class="menu-card-footer">
+            <span class="menu-price">24,90 €</span>
+            <span class="menu-tag">Signature</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Plat 3 -->
+      <div class="menu-card" data-categorie="plats">
+        <img src="image/tteokbokki.jpg" alt="Tteokbokki">
+        <div class="menu-card-body">
+          <h3>Tteokbokki</h3>
+          <p>Gâteaux de riz épicés mijotés dans une sauce gochujang, œufs et fishcake.</p>
+          <div class="menu-card-footer">
+            <span class="menu-price">11,90 €</span>
+            <span class="menu-tag">Végétarien</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Plat 4 -->
+      <div class="menu-card" data-categorie="plats">
+        <img src="image/ramyeon.jpg" alt="Ramyeon">
+        <div class="menu-card-body">
+          <h3>Ramyeon</h3>
+          <p>Nouilles épicées en bouillon de bœuf, œuf mollet, champignons et algues.</p>
+          <div class="menu-card-footer">
+            <span class="menu-price">13,90 €</span>
+            <span class="menu-tag">Épicé</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Plat 5 -->
+      <div class="menu-card" data-categorie="plats">
+        <img src="image/dakgalbi.jpg" alt="Dakgalbi">
+        <div class="menu-card-body">
+          <h3>Dakgalbi</h3>
+          <p>Poulet sauté épicé avec légumes, gâteaux de riz et sauce gochujang.</p>
+          <div class="menu-card-footer">
+            <span class="menu-price">16,90 €</span>
+            <span class="menu-tag">Épicé</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Plat 6 -->
+      <div class="menu-card" data-categorie="plats">
+        <img src="image/sundubu.jpg" alt="Sundubu Jjigae">
+        <div class="menu-card-body">
+          <h3>Sundubu Jjigae</h3>
+          <p>Soupe de tofu soyeux épicée avec fruits de mer, champignons et œuf.</p>
+          <div class="menu-card-footer">
+            <span class="menu-price">15,90 €</span>
+            <span class="menu-tag">Plat</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- ── DESSERTS ── -->
+
+      <!-- Dessert 1 -->
+      <div class="menu-card" data-categorie="desserts">
+        <img src="image/bingsu.jpg" alt="Bingsu">
+        <div class="menu-card-body">
+          <h3>Bingsu</h3>
+          <p>Glace rasée coréenne garnie de haricots rouges, mochi et sirop de lait condensé.</p>
+          <div class="menu-card-footer">
+            <span class="menu-price">7,90 €</span>
+            <span class="menu-tag">Dessert</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Dessert 2 -->
+      <div class="menu-card" data-categorie="desserts">
+        <img src="image/hotteok.jpg" alt="Hotteok">
+        <div class="menu-card-body">
+          <h3>Hotteok</h3>
+          <p>Pancakes coréens fourrés à la cassonade, cannelle et noix caramélisées.</p>
+          <div class="menu-card-footer">
+            <span class="menu-price">5,90 €</span>
+            <span class="menu-tag">Dessert</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- ── BOISSONS ── -->
+
+      <!-- Boisson 1 -->
+      <div class="menu-card" data-categorie="boissons">
+        <img src="image/soju.jpg" alt="Soju">
+        <div class="menu-card-body">
+          <h3>Soju</h3>
+          <p>Alcool coréen traditionnel, léger et fruité. Nature, pêche ou fraise.</p>
+          <div class="menu-card-footer">
+            <span class="menu-price">6,90 €</span>
+            <span class="menu-tag">Alcool</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Boisson 2 -->
+      <div class="menu-card" data-categorie="boissons">
+        <img src="image/sikhye.jpg" alt="Sikhye">
+        <div class="menu-card-body">
+          <h3>Sikhye</h3>
+          <p>Boisson sucrée traditionnelle coréenne à base de riz fermenté, fraîche et légère.</p>
+          <div class="menu-card-footer">
+            <span class="menu-price">3,90 €</span>
+            <span class="menu-tag">Sans alcool</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       CTA — Appel à l'action vers la réservation
+  ════════════════════════════════════════════════════════════ -->
+  <section class="menu-cta">
+    <h2>Envie de déguster nos plats ?</h2>
+    <p>Réservez votre table dès maintenant et vivez une expérience coréenne unique.</p>
+    <a href="contact.html" class="btn-primary">Réserver une table</a>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       FOOTER
+  ════════════════════════════════════════════════════════════ -->
+  <footer>
+    <span class="footer-logo">SEOUL<span>BITES</span></span>
+    <p>© 2025 Seoul Bites — Tous droits réservés</p>
+    <div class="footer-links">
+      <a href="index.html">Accueil</a>
+      <a href="menu.html">Menu</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>

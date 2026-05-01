@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Seoul Bites – Restaurant Coréen</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <!-- Polices Google : Montserrat pour les titres, Inter pour le texte -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       HEADER — Logo + navigation principale
+       Fond noir, sticky en haut de page
+  ════════════════════════════════════════════════════════════ -->
+  <header>
+    <a href="index.html" class="logo">SEOUL<span>BITES</span></a>
+    <nav>
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <!-- Bouton réservation mis en avant -->
+        <li><a href="contact.html" class="nav-btn">Réserver</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       HERO — Image plein écran avec slogan et CTA
+       L'image de fond .hero-bg est animée au hover (zoom lent)
+  ════════════════════════════════════════════════════════════ -->
+  <section class="hero">
+    <!-- Image de fond séparée pour l'animation zoom -->
+    <div class="hero-bg"></div>
+
+    <div class="hero-content">
+      <!-- Étiquette décorative -->
+      <span class="hero-tag">Restaurant Coréen — Paris</span>
+
+      <h1>La cuisine<br>coréenne<br><span>authentique</span></h1>
+
+      <p>
+        Des saveurs de Séoul directement dans votre assiette.<br>
+        Kimchi, Bibimbap, Korean BBQ et bien plus encore.
+      </p>
+
+      <!-- Boutons d'action -->
+      <div class="hero-btns">
+        <a href="menu.html" class="btn-primary">Voir le menu</a>
+        <a href="contact.html" class="btn-secondary">Réserver une table</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       À PROPOS — Histoire du restaurant
+       Flex : image à gauche, texte à droite
+  ════════════════════════════════════════════════════════════ -->
+  <section class="section about">
+
+    <!-- Image du restaurant -->
+    <div class="about-img">
+      <img src="image/about.jpg" alt="Intérieur Seoul Bites">
+    </div>
+
+    <!-- Texte et stats -->
+    <div class="about-content">
+      <span class="section-tag">Notre histoire</span>
+      <h2>Une passion pour<br>la cuisine coréenne</h2>
+      <p>
+        Fondé en 2018, Seoul Bites est né d'une passion pour la gastronomie
+        coréenne et de l'envie de partager des saveurs authentiques avec Paris.
+      </p>
+      <p>
+        Chaque plat est préparé avec des ingrédients frais, importés directement
+        de Corée du Sud, pour vous offrir une expérience culinaire unique et
+        mémorable.
+      </p>
+
+      <!-- Chiffres clés -->
+      <div class="about-stats">
+        <div class="stat">
+          <h3>+5000</h3>
+          <p>Clients satisfaits</p>
+        </div>
+        <div class="stat">
+          <h3>30+</h3>
+          <p>Plats au menu</p>
+        </div>
+        <div class="stat">
+          <h3>7</h3>
+          <p>Ans d'expérience</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       APERÇU MENU — 3 plats mis en avant
+       Fond noir, cartes avec image et prix
+  ════════════════════════════════════════════════════════════ -->
+  <section class="section menu-preview">
+    <span class="section-tag">Nos spécialités</span>
+    <h2>Ce qui fait notre réputation</h2>
+    <p>Des plats préparés avec amour et des ingrédients d'exception.</p>
+
+    <div class="menu-grid">
+
+      <!-- Plat 1 -->
+      <div class="menu-card">
+        <img src="image/bibimbap.jpg" alt="Bibimbap">
+        <div class="menu-card-body">
+          <h3>Bibimbap</h3>
+          <p>Riz chaud garni de légumes sautés, bœuf mariné et œuf, le tout arrosé de sauce gochujang.</p>
+          <div class="menu-card-footer">
+            <span class="menu-price">14,90 €</span>
+            <span class="menu-tag">Best-seller</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Plat 2 -->
+      <div class="menu-card">
+        <img src="image/korean-bbq.jpg" alt="Korean BBQ">
+        <div class="menu-card-body">
+          <h3>Korean BBQ</h3>
+          <p>Viandes marinées grillées à la table sur charbon de bois, servies avec kimchi et banchan.</p>
+          <div class="menu-card-footer">
+            <span class="menu-price">24,90 €</span>
+            <span class="menu-tag">Signature</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Plat 3 -->
+      <div class="menu-card">
+        <img src="image/tteokbokki.jpg" alt="Tteokbokki">
+        <div class="menu-card-body">
+          <h3>Tteokbokki</h3>
+          <p>Gâteaux de riz épicés mijotés dans une sauce gochujang, accompagnés d'œufs et de fishcake.</p>
+          <div class="menu-card-footer">
+            <span class="menu-price">11,90 €</span>
+            <span class="menu-tag">Végétarien</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Lien vers le menu complet -->
+    <div style="text-align:center; margin-top: 50px;">
+      <a href="menu.html" class="btn-primary">Voir tout le menu</a>
+    </div>
+
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       TÉMOIGNAGES — Avis clients
+       3 cartes avec étoiles et citation
+  ════════════════════════════════════════════════════════════ -->
+  <section class="section temoignages">
+    <span class="section-tag">Avis clients</span>
+    <h2>Ce que disent nos clients</h2>
+
+    <div class="temoignages-grid">
+
+      <!-- Avis 1 -->
+      <div class="temoignage-card">
+        <div class="stars">★★★★★</div>
+        <p>Le meilleur Korean BBQ de Paris, sans hésitation. Les viandes sont tendres, la sauce gochujang est parfaite. On reviendra !</p>
+        <cite>— Sophie M.</cite>
+      </div>
+
+      <!-- Avis 2 -->
+      <div class="temoignage-card">
+        <div class="stars">★★★★★</div>
+        <p>Une ambiance incroyable et des saveurs authentiques. Le Bibimbap était exactement comme à Séoul. Bravo à toute l'équipe !</p>
+        <cite>— Thomas D.</cite>
+      </div>
+
+      <!-- Avis 3 -->
+      <div class="temoignage-card">
+        <div class="stars">★★★★★</div>
+        <p>Accueil chaleureux, service rapide et plats délicieux. Le Tteokbokki était épicé à souhait. Je recommande vivement !</p>
+        <cite>— Amina K.</cite>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       FOOTER — Logo, liens, copyright
+  ════════════════════════════════════════════════════════════ -->
+  <footer>
+    <span class="footer-logo">SEOUL<span>BITES</span></span>
+
+    <p>© 2025 Seoul Bites — Tous droits réservés</p>
+
+    <div class="footer-links">
+      <a href="index.html">Accueil</a>
+      <a href="menu.html">Menu</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>

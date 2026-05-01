@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact – Seoul Bites</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <!-- Polices Google : Montserrat pour les titres, Inter pour le texte -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       HEADER — Logo + navigation principale
+  ════════════════════════════════════════════════════════════ -->
+  <header>
+    <a href="index.html" class="logo">SEOUL<span>BITES</span></a>
+    <nav>
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="contact.html" class="nav-btn">Réserver</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       SECTION CONTACT
+       Deux colonnes : infos à gauche, formulaire à droite
+       script.js gère la validation et l'affichage du message
+  ════════════════════════════════════════════════════════════ -->
+  <section class="section contact">
+
+    <!-- ── Informations de contact ── -->
+    <div class="contact-info">
+
+      <span class="section-tag">Nous trouver</span>
+      <h2>Venez nous rendre visite</h2>
+
+      <!-- Adresse -->
+      <div class="contact-detail">
+        <div class="contact-icon">📍</div>
+        <div>
+          <h4>Adresse</h4>
+          <p>32 Rue de Séoul, 75011 Paris</p>
+        </div>
+      </div>
+
+      <!-- Horaires -->
+      <div class="contact-detail">
+        <div class="contact-icon">🕐</div>
+        <div>
+          <h4>Horaires</h4>
+          <p>
+            Lundi – Vendredi : 12h – 14h30 / 19h – 22h30<br>
+            Samedi – Dimanche : 12h – 23h
+          </p>
+        </div>
+      </div>
+
+      <!-- Téléphone -->
+      <div class="contact-detail">
+        <div class="contact-icon">📞</div>
+        <div>
+          <h4>Téléphone</h4>
+          <p>+33 1 42 08 75 30</p>
+        </div>
+      </div>
+
+      <!-- Email -->
+      <div class="contact-detail">
+        <div class="contact-icon">✉️</div>
+        <div>
+          <h4>Email</h4>
+          <p>contact@seoulbites.fr</p>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- ── Formulaire de réservation ──
+         script.js intercepte la soumission et valide les champs
+         avant d'afficher le message de confirmation (#form-msg) -->
+    <div class="contact-form">
+
+      <form id="reservation-form" novalidate>
+
+        <!-- Nom -->
+        <div class="form-group">
+          <label for="nom">Nom complet *</label>
+          <input
+            type="text"
+            id="nom"
+            name="nom"
+            placeholder="Votre nom"
+            required>
+        </div>
+
+        <!-- Email -->
+        <div class="form-group">
+          <label for="email">Email *</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="votre@email.fr"
+            required>
+        </div>
+
+        <!-- Téléphone -->
+        <div class="form-group">
+          <label for="tel">Téléphone</label>
+          <input
+            type="tel"
+            id="tel"
+            name="tel"
+            placeholder="+33 6 00 00 00 00">
+        </div>
+
+        <!-- Date de réservation -->
+        <div class="form-group">
+          <label for="date">Date souhaitée *</label>
+          <input
+            type="date"
+            id="date"
+            name="date"
+            required>
+        </div>
+
+        <!-- Nombre de personnes -->
+        <div class="form-group">
+          <label for="personnes">Nombre de personnes *</label>
+          <select id="personnes" name="personnes" required>
+            <option value="">-- Sélectionner --</option>
+            <option value="1">1 personne</option>
+            <option value="2">2 personnes</option>
+            <option value="3">3 personnes</option>
+            <option value="4">4 personnes</option>
+            <option value="5">5 personnes</option>
+            <option value="6+">6 personnes et plus</option>
+          </select>
+        </div>
+
+        <!-- Message optionnel -->
+        <div class="form-group">
+          <label for="message">Message (optionnel)</label>
+          <textarea
+            id="message"
+            name="message"
+            placeholder="Allergies, occasions spéciales, demandes particulières...">
+          </textarea>
+        </div>
+
+        <!-- Bouton de soumission — intercepté par script.js -->
+        <button type="submit" class="btn-primary" style="width:100%; margin-top:8px;">
+          Confirmer la réservation
+        </button>
+
+        <!-- Message de succès ou d'erreur affiché par script.js -->
+        <div id="form-msg"></div>
+
+      </form>
+
+    </div>
+
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       FOOTER
+  ════════════════════════════════════════════════════════════ -->
+  <footer>
+    <span class="footer-logo">SEOUL<span>BITES</span></span>
+    <p>© 2025 Seoul Bites — Tous droits réservés</p>
+    <div class="footer-links">
+      <a href="index.html">Accueil</a>
+      <a href="menu.html">Menu</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
